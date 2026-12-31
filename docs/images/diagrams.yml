@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../turbo_net/docs/images
+
+diagrams:
+  capture-meter:
+    format: capture
+    file: meter
+    date: 2026-12-30
+    title: {es: "¿Qué ves al abrir la página?", en: "What do you see when you open it?"}
+    alt:
+      es: "La página de turbo_net antes de una prueba, con el medidor en cero, el botón para iniciar y las casillas de resultados."
+      en: "The turbo_net page, in Spanish, before a test, with the meter at zero, the start button and the result boxes."
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Qué mide la prueba?", en: "What does the test measure?"}
+    alt:
+      es: "La prueba mide primero cuánto tarda en responder la red, después la velocidad de descarga y al final la de subida."
+      en: "The test first measures how long the network takes to answer, then the download speed and last the upload speed."
+    cards:
+      - {role: check, icon: network, es: ["Respuesta", "cuánto tarda"], en: ["Response", "how long it takes"]}
+      - {role: work, icon: download, es: ["Descarga", "recibir datos"], en: ["Download", "receiving data"]}
+      - {role: work, icon: publish, es: ["Subida", "enviar datos"], en: ["Upload", "sending data"]}
